@@ -10,3 +10,12 @@ Electric Utilities - Almost exacly the same in all aspects across this group
 
 When choosing the stocks in the bank group, i thought back to the incident in may 2023 with the regional bank collapase. Would one of those have been in my list if the situation had gone differently.
 picking only from companies that we know survive into the future. This introduces some bias into the reslts we found, since the data we used was picked in hindsight.
+
+12-02-2026
+Wrote a script to download chosen ticker data, then audited this data.
+Writing the script proved to be pretty simple, but when analyzing, I had to learn about several pandas and python built-ins that I hadn't used before.
+Audit results: Data is relatively very clean. Start and end dates all match, and there are no NaNs in the middle of the data. Further tests proved big jumps all matched real events, and there were no stale or non-negative prices.
+Decision: Data needs no cleaning. Write a function with asserts that checks the data is clean before being used in order to ensure no bad data is used in redownloads, etc.
+
+12-02-2026
+Wrote a rough data validation function. Used most of the tests that i ran manually in the audit to create the function. Now, i need to write tests and ensure it works as intended.
