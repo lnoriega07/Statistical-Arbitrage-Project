@@ -19,3 +19,8 @@ Decision: Data needs no cleaning. Write a function with asserts that checks the 
 
 12-02-2026
 Wrote a rough data validation function. Used most of the tests that i ran manually in the audit to create the function. Now, i need to write tests and ensure it works as intended.
+
+12-03-2026
+Finalized the data validation function and added several tests. The process went as expected with little to mention.
+Coded a log_returns function with tests. I ran into a problem with the order of operations in the function, where due to the fact that i removed the first row (all NaNs) BEFORE dividing by the previous days meant the old second row became the new first row and was also now full of NaNs. Flipping the order fixed this issue.
+Also built a quick pipeline file, fixing I/O for the log_returns function and also giving me a build_log_returns and load_log_returns to quickly access a full returns table in any notebook.
