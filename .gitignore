@@ -22,5 +22,8 @@ data/processed/*
 .DS_Store
 Thumbs.db
 .vscode/
-
 *.egg-info
+
+# Figures
+reports/figures/*
+!reports/figures/.gitkeep

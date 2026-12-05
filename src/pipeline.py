@@ -2,8 +2,9 @@ from pathlib import Path
 import pandas as pd
 from src.returns import log_returns
 from src.data import download_prices
+from src.paths import PROCESSED_DIR
 
-PROCESSED_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
+# PROCESSED_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
 
 def save_log_returns(log_rets, filename):
     """Save log returns DataFrame to parquet"""
@@ -23,6 +24,6 @@ def load_log_returns(filename):
     """Load log returns DataFrame from parquet"""
     path = PROCESSED_DIR / filename
     if not path.exists():
-        raise FileNotFoundError(f"{filename} does not exist in {PROCESSED_DIR}, run build_log_returns first")
+        raise FileNotFoundError("Does not exist, run build_log_returns first")
     log_rets = pd.read_parquet(path)
     return log_rets
