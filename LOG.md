@@ -24,3 +24,8 @@ Wrote a rough data validation function. Used most of the tests that i ran manual
 Finalized the data validation function and added several tests. The process went as expected with little to mention.
 Coded a log_returns function with tests. I ran into a problem with the order of operations in the function, where due to the fact that i removed the first row (all NaNs) BEFORE dividing by the previous days meant the old second row became the new first row and was also now full of NaNs. Flipping the order fixed this issue.
 Also built a quick pipeline file, fixing I/O for the log_returns function and also giving me a build_log_returns and load_log_returns to quickly access a full returns table in any notebook.
+
+12-05-2026
+Worked with creating different plots of historical price data. Wrote a save_fig function to automatically save future plots and access them from anywhere in the repo.
+Read stationarity section in "Forecasting: Principles and Practice", learning about differencing, random noise vs random walks, ACF, etc.
+Worked on understanding stationarity in notebook 2. Simulated white noise and a random walk and plotted their ACFs. Then, plotted the ACFs of log prices and log returns for a singular ticker. This visually showed that prices (and log prices) are non-stationary since the ACF looks the same as a random walk and log returns are stationary (same as white noise). One difference: log returns have clumped periods of high/low volatility. This means big values tend to be clumped together, which does not happen in white noise.
