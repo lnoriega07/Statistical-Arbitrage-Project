@@ -29,3 +29,11 @@ Also built a quick pipeline file, fixing I/O for the log_returns function and al
 Worked with creating different plots of historical price data. Wrote a save_fig function to automatically save future plots and access them from anywhere in the repo.
 Read stationarity section in "Forecasting: Principles and Practice", learning about differencing, random noise vs random walks, ACF, etc.
 Worked on understanding stationarity in notebook 2. Simulated white noise and a random walk and plotted their ACFs. Then, plotted the ACFs of log prices and log returns for a singular ticker. This visually showed that prices (and log prices) are non-stationary since the ACF looks the same as a random walk and log returns are stationary (same as white noise). One difference: log returns have clumped periods of high/low volatility. This means big values tend to be clumped together, which does not happen in white noise.
+
+12-06-2026
+Learned about the ADF test to determine stationarity. It has the null hypothesis: The series has a unit root (non-stationary), and alternative hypothesis: The series is stationary. If p < 0.05, we reject the null hypothesis (and so the series is likely stationary).
+
+12-08-2026
+Spent yesterday and today working on the final exercise of the week. I first conducted a learning experiment by simulating two random walks and performing a linear regression on each other, repeated for 1000 runs. I analyzed the results, mainly the mean r^2, the standard deviation of the t-values, and the p-value rejection rate. This taught me that regressing price on price gives you impressive-looking stats (seem to be pairlike) but are actually nonsense. 
+I think I spent too much time on this, as I was trying to make clean and nice-looking code and also create functions to put in src to automate the process, when in reality I probably will not need them again and ended up loosing more time than I'll gain in the future. In following experiments, I will focus more on learning the lesson than on coding perfectly.
+

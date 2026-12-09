@@ -3,8 +3,6 @@ from src.paths import RAW_DIR
 import pandas as pd
 import yfinance as yf
 
-# RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
-
 def download_prices(tickers, start, end, filename):
     """Download adjusted daily prices and volumes, caching to parquet"""
     path = RAW_DIR / filename
