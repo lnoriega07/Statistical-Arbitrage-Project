@@ -37,3 +37,9 @@ Learned about the ADF test to determine stationarity. It has the null hypothesis
 Spent yesterday and today working on the final exercise of the week. I first conducted a learning experiment by simulating two random walks and performing a linear regression on each other, repeated for 1000 runs. I analyzed the results, mainly the mean r^2, the standard deviation of the t-values, and the p-value rejection rate. This taught me that regressing price on price gives you impressive-looking stats (seem to be pairlike) but are actually nonsense. 
 I think I spent too much time on this, as I was trying to make clean and nice-looking code and also create functions to put in src to automate the process, when in reality I probably will not need them again and ended up loosing more time than I'll gain in the future. In following experiments, I will focus more on learning the lesson than on coding perfectly.
 
+12-10-2026
+Studied cointegration and its properties. This gave me a deeper look into how pairs trading actually works: find a pair of price series for which a linear combination of their (log) returns is stationary. I also learned about the Engle-Granger test for cointegration, who's null hypothesis is that the given pair is not cointegrated.
+
+12-14-2026
+Completed an in-depth exploration of cointegration and howto test for it over the past 3 days. Learned about how the coint test actually works by running one "by hand" with linear regression and the ADF test. What was surprising was that the test statistics didn't match up when doing it by hndand using the coint function, which I later learned was because the built-in test accounts for certain biases present in the process. I also explored the concept of half-life and what it tells us about the feasibility of trading a pair, as well as exploring rolling z-scores and understanding what they tell us about cointegration + how pairs trading can go wrong
+
